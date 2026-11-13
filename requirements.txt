@@ -5,4 +5,4 @@ rich==15.0.0
 
 # Tests
 pytest==9.2.0
-pytest-mock==3.16.1
+pytest-mock==3.17.0
